@@ -16,4 +16,4 @@ HTML, CSS et JavaScript sans dépendance ni étape de build.
 python3 -m http.server 8000
 ```
 
-Polices Gabarito et Instrument Sans, sous licence SIL OFL (voir `fonts/`).
+Police JetBrains Mono, sous licence SIL OFL (voir `fonts/`).
