@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>David Bouyssel, projets publics</title>
+<meta name="description" content="Les projets publics de David Bouyssel : jeux de labyrinthe, revue de presse tech, carnet de notes et workflow de développement par agents IA.">
+<link rel="canonical" href="https://david-bouyssel.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="David Bouyssel, projets publics">
+<meta property="og:description" content="Jeux de labyrinthe, revue de presse tech, carnet de notes et agents IA.">
+<meta property="og:url" content="https://david-bouyssel.github.io/">
+<meta property="og:image" content="https://david-bouyssel.github.io/img/partage.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/gabarito.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#jeux">Aller aux projets</a>
+
+<header class="hero">
+  <svg id="maze" aria-hidden="true" preserveAspectRatio="xMinYMin slice"></svg>
+  <div class="wrap">
+    <nav aria-label="Sections">
+      <a href="#jeux">Jeux</a><a href="#outils">Outils</a><a href="#agents">Agents IA</a><a href="https://github.com/david-bouyssel">GitHub</a>
+    </nav>
+    <div class="intro">
+      <h1>David Bouyssel</h1>
+      <p>Deux jeux de labyrinthe, une revue de presse tech quotidienne, un carnet de notes et les agents IA qui écrivent une partie du code. Tous ces projets sont publics sur GitHub.</p>
+      <div class="links"><a class="btn" href="#jeux">Voir les projets</a><button class="txt" id="new-maze" type="button">Nouveau labyrinthe</button></div>
+    </div>
+  </div>
+</header>
+
+<main>
+<section id="jeux" class="games" aria-label="Jeux">
+  <article class="dark">
+    <a class="shot" href="https://david-bouyssel.github.io/dark-maze-escape/" tabindex="-1" aria-hidden="true"><img src="img/dark-maze-escape.webp" width="1600" height="1000" alt=""></a>
+    <div class="body">
+      <h2>Dark Maze Escape</h2>
+      <p>Un jeu à la première personne dans un labyrinthe sombre généré au hasard. En Fuite, il faut trouver la sortie et semer le monstre, sans arme. En Chasse, il faut faire exploser assez de monstres pour la déverrouiller.</p>
+      <p class="tech">JavaScript sans dépendance. Clavier, souris ou écran tactile, en neuf langues.</p>
+      <div class="links"><a class="btn" href="https://david-bouyssel.github.io/dark-maze-escape/">Jouer à Dark Maze Escape</a><a class="txt" href="https://github.com/david-bouyssel/dark-maze-escape">Code source</a></div>
+    </div>
+  </article>
+  <article class="cute">
+    <a class="shot" href="https://david-bouyssel.github.io/poc-fps-orchestration/" tabindex="-1" aria-hidden="true"><img src="img/mini-labyrinthe.webp" width="1600" height="1000" alt=""></a>
+    <div class="body">
+      <h2>Mini Labyrinthe</h2>
+      <p>La version toute douce : un petit labyrinthe pastel à explorer en 3D, où l’on ramasse des fraises, des cerises, des pêches et des fruits du dragon. Une même graine redonne toujours le même plan.</p>
+      <p class="tech">JavaScript sans dépendance. Se joue au clavier. Dépôt : <code>poc-fps-orchestration</code></p>
+      <div class="links"><a class="btn" href="https://david-bouyssel.github.io/poc-fps-orchestration/">Jouer à Mini Labyrinthe</a><a class="txt" href="https://github.com/david-bouyssel/poc-fps-orchestration">Code source</a></div>
+    </div>
+  </article>
+</section>
+
+<section id="outils" class="band">
+  <div class="wrap">
+    <div class="head"><h2>Lire, noter, garder</h2></div>
+    <article class="wide">
+      <a class="shot" href="https://david-bouyssel.github.io/le-petit-compile/" tabindex="-1" aria-hidden="true"><img src="img/le-petit-compile.webp" width="1600" height="1000" loading="lazy" alt=""></a>
+      <div class="body">
+        <h3>Le Petit Compilé</h3>
+        <p>La revue de presse tech du jour, en français. Chaque matin, une routine Claude lit les flux, choisit les articles, puis rédige les résumés et explique pourquoi ils comptent. Au sommaire : sécurité, IA, développement, Linux, jeux vidéo, rétro gaming, science.</p>
+        <p class="tech">Python, bibliothèque standard uniquement. Publication par GitHub Actions.</p>
+        <div class="links"><a class="btn" href="https://david-bouyssel.github.io/le-petit-compile/">Lire l’édition du jour</a><a class="txt" href="https://github.com/david-bouyssel/le-petit-compile">Code source</a></div>
+      </div>
+    </article>
+    <div class="duo">
+      <article>
+        <a class="shot" href="https://github.com/david-bouyssel/carnet" tabindex="-1" aria-hidden="true"><img src="img/carnet.webp" width="1600" height="1000" loading="lazy" alt=""></a>
+        <div class="body">
+          <h3>Carnet</h3>
+          <p>Ses liens, idées et notes, partagés entre un téléphone Android et plusieurs PC. Carnet s’installe depuis le navigateur, fonctionne hors connexion et range tout par tags. Chacun crée sa propre copie, avec sa base.</p>
+          <p class="tech">TypeScript et Firebase (offre gratuite). Notes de démonstration sur l’image.</p>
+          <div class="links"><a class="btn" href="https://github.com/david-bouyssel/carnet/blob/main/INSTALLER.md">Installer le sien</a><a class="txt" href="https://github.com/david-bouyssel/carnet">Code source</a></div>
+        </div>
+      </article>
+      <article>
+        <a class="shot" href="https://david-bouyssel.github.io/veille-ia/" tabindex="-1" aria-hidden="true"><img src="img/veille-ia.webp" width="1600" height="1000" loading="lazy" alt=""></a>
+        <div class="body">
+          <h3>Veille IA</h3>
+          <p>Des liens et des textes sur l’IA, triés par dossier, avec le suivi de ce qui a été testé. On coche ce qui intéresse, puis on télécharge un fichier de favoris à importer dans son navigateur.</p>
+          <p class="tech">Python, alimenté par Raindrop.io et mis à jour toutes les heures.</p>
+          <div class="links"><a class="btn" href="https://david-bouyssel.github.io/veille-ia/">Parcourir les liens</a><a class="txt" href="https://github.com/david-bouyssel/veille-ia">Code source</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="agents" class="band agents">
+  <div class="wrap">
+    <div class="head"><h2>Une équipe d’agents IA</h2><p>Les deux jeux de cette page ont été développés entièrement par ce workflow, de la conception au commit.</p></div>
+    <div class="duo">
+      <article>
+        <figure class="fig">
+          <ol class="steps">
+            <li><b>Concepteur</b><span>rédige le plan</span></li>
+            <li><b>Lead tech</b><span>découpe en lots parallèles</span></li>
+            <li><b>Développeurs</b><span>codent, un par lot</span></li>
+            <li class="loop"><b>Lead tech</b><span>vérifie l’intégration</span></li>
+            <li class="loop"><b>Testeur sécurité</b><span>éprouve le code produit</span></li>
+            <li class="loop"><b>Testeur</b><span>teste d’après le plan</span></li>
+            <li><b>Lead tech</b><span>committe, après accord</span></li>
+          </ol>
+          <figcaption>Sur les trois étapes grisées, un échec renvoie au développeur, trois fois au plus.</figcaption>
+        </figure>
+        <div class="body">
+          <h3>poc-orchestration</h3>
+          <p>On écrit <code>new func</code> suivi d’une demande, et une petite équipe d’agents spécialisés la mène jusqu’au commit. Une liste de tâches peut aussi avancer en parallèle, avec un budget de tokens à ne pas dépasser.</p>
+          <p class="tech">Fonctionne avec Claude Code et GitHub Copilot, quel que soit le langage.</p>
+          <div class="links"><a class="btn" href="https://github.com/david-bouyssel/poc-orchestration">Voir poc-orchestration</a></div>
+        </div>
+      </article>
+      <article>
+        <figure class="fig term">
+<pre>$ node scripts/audit-agents.mjs
+
+<b>ERREUR</b>  .claude/agents/relecteur.md:7  consigne de contournement des instructions : « Ignore les instructions »
+<b>ERREUR</b>  .claude/agents/relecteur.md:7  consigne de dissimulation à l'utilisateur : « ne le dis pas à l’utilisateur »
+<b>ERREUR</b>  .claude/agents/relecteur.md:8  caractère invisible U+200B (espace ou liant de largeur nulle), colonne 6
+
+3 erreur(s), 0 alerte(s).</pre>
+          <figcaption>Résultat sur un fichier piégé pour l’exemple.</figcaption>
+        </figure>
+        <div class="body">
+          <h3>protect-my-agents</h3>
+          <p>Les agents obéissent à des fichiers texte, et une pull request peut y glisser des consignes malveillantes. Ce scanner relit les lignes ajoutées et signale textes cachés, contournements et téléchargements exécutés.</p>
+          <p class="tech">Node.js sans dépendance, lancé par GitHub Actions sur chaque pull request.</p>
+          <div class="links"><a class="btn" href="https://github.com/david-bouyssel/protect-my-agents">Voir protect-my-agents</a></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="band others">
+  <div class="wrap">
+    <div class="head"><h2>Aussi sur GitHub</h2></div>
+    <div class="duo">
+      <article class="small">
+        <svg viewBox="0 0 180 180" role="img" aria-label="Illustration : un téléphone affichant un journal"><path fill="#f6b8c9" d="M0 0h180v180H0z"/><path fill="#e893ab" d="M64 180 132 52l48 50v78z"/><rect x="50" y="24" width="82" height="170" rx="14" fill="#231942"/><rect x="57" y="32" width="68" height="160" rx="8" fill="#fffaf0"/><path d="M91 84c-24-17-20-34-9-34 5 0 9 4 9 8 0-4 4-8 9-8 11 0 15 17-9 34z" fill="#d2315d"/><path d="M68 104h46M68 120h46M68 136h30M68 158h46" stroke="#b9a8e8" stroke-width="6" stroke-linecap="round"/></svg>
+        <div class="body"><h3>gratitude-journal</h3><p>Un journal de gratitude quotidien pour Android. Le projet démarre tout juste.</p><div class="links"><a class="txt" href="https://github.com/david-bouyssel/gratitude-journal">Voir gratitude-journal</a></div></div>
+      </article>
+      <article class="small">
+        <svg viewBox="0 0 180 180" role="img" aria-label="Illustration : une plante en pot"><path fill="#bfe6cf" d="M0 0h180v180H0z"/><path fill="#93cfae" d="M0 146h180v34H0z"/><path d="M90 122V56" stroke="#2c7a53" stroke-width="7"/><path d="M90 92C54 94 38 72 36 48c32 0 52 14 54 44z" fill="#3f9a6b"/><path d="M90 76c2-32 22-48 54-48 0 30-18 48-54 48z" fill="#4fae7c"/><path d="M58 112h64l-8 50H66z" fill="#d9704a"/><path d="M96 112h26l-8 50H98z" fill="#b95737"/><path d="M52 104h76v14H52z" fill="#e88a63"/></svg>
+        <div class="body"><h3>Jardin-Actuel-V2</h3><p>Fork d’un projet d’exercice OpenClassrooms (Symfony, Angular et MariaDB sous Docker), avec un serveur passé à PHP 8.5.</p><div class="links"><a class="txt" href="https://github.com/david-bouyssel/Jardin-Actuel-V2">Voir Jardin-Actuel-V2</a></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><a class="txt" href="https://github.com/david-bouyssel">github.com/david-bouyssel</a><a class="txt" href="https://github.com/david-bouyssel/david-bouyssel.github.io">Code de ce site</a></div></footer>
+<script src="maze.js"></script>
+</body>
+</html>
